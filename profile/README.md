@@ -2,10 +2,6 @@
 
 We build websites and web apps for Nigerian businesses, and we make our own software products.
 
-## What we're working on
-
-- **Ajo**: a tool for running savings circles without the notebook and the reminder messages. In development.
-
 ## What we build with
 
 Next.js, NestJS, TypeScript, and Nx or Turborepo for monorepos.
